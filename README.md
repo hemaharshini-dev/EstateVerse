@@ -15,6 +15,10 @@ The concept property is **Aurelia Heights**, a fictional residential development
 
 ---
 
+## Demo video
+
+[![Watch the EstateVerse demo](https://img.shields.io/badge/Demo%20Video-Watch%20on%20Google%20Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1868uWZhdaaUZH7g1I8JFNihDQc7h2EbF/view?usp=sharing)
+
 ## Why this project
 
 EstateVerse explores the product and engineering challenges behind digital property discovery:
